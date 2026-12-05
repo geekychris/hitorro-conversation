@@ -43,3 +43,7 @@ segments/
 *.xml
 !pom.xml
 !src/**/*.xml
+
+# Local Maven repository used by the build (see .mvn/settings.xml)
+.mvn-repo/
+!.mvn/settings.xml
